@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diihvibesign | Design that connects. Strategy that transforms.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Montserrat:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f4f0ea;--ink:#120d1f;--mute:#5b5668;--line:#dcd5ca;--v:#7a4df5;--v2:#a487ff;--k:#07060a;--iv:#f3efe8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07060a;--ink:#f3efe8;--mute:#a29cb4;--line:#251f33}}
+:root[data-theme="dark"]{--bg:#07060a;--ink:#f3efe8;--mute:#a29cb4;--line:#251f33}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Montserrat,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;margin:0;line-height:1.02}
+.hero{position:relative;overflow:hidden;margin-top:20px;border-radius:20px;background:var(--k);color:var(--iv);padding:clamp(28px,6vw,64px) clamp(20px,5vw,56px);text-align:center}
+.hero::before,.hero::after{content:"";position:absolute;top:-60px;width:140px;height:140px;border:2px solid var(--v);border-radius:50%;opacity:.5}
+.hero::before{left:-70px}.hero::after{right:-70px}
+.tag{font:600 11px/1.6 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.hero .tag{color:var(--iv)}
+.mark{font-size:clamp(44px,11vw,120px);font-weight:800;letter-spacing:-.02em;margin:18px 0}
+.mark em{font-style:normal;color:var(--v)}
+.lead{max-width:50ch;margin:0 auto 24px;color:#cfc9dc}
+.btn{display:inline-block;background:var(--v);color:#fff;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--v2);outline-offset:3px}
+.pts{display:flex;justify-content:center;gap:28px;margin-top:26px}
+.pts b{font:600 10px/1.5 Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--v2)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:24px 0 8px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+h2{font-size:clamp(28px,4.5vw,44px);font-weight:700}
+.sec{padding:36px 0 8px}
+.sec>p{color:var(--mute);margin:8px 0 22px;max-width:56ch}
+figure{margin:0 0 22px;break-inside:avoid}
+figcaption{padding:10px 2px 0;font-size:14px}
+figcaption b{display:block;font:700 18px "Playfair Display",serif}
+figcaption span{color:var(--mute)}
+details{font-size:13px;color:var(--mute);margin-top:4px}
+summary{cursor:pointer;color:var(--v)}
+summary:focus-visible{outline:2px solid var(--v);outline-offset:2px}
+details p{margin:6px 0 0}
+.work{columns:3 260px;column-gap:16px}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.strip .art{flex:0 0 min(74vw,290px);scroll-snap-align:start}
+.art{container-type:inline-size;position:relative;overflow:hidden;border-radius:14px;display:flex;flex-direction:column;justify-content:space-between;padding:8cqw;color:var(--iv);background:var(--k)}
+.art>*{position:relative;z-index:1}
+.art h3{font-size:11cqw;font-weight:800;letter-spacing:-.01em}
+.art p{margin:3cqw 0 0;font-size:4.6cqw;line-height:1.4}
+.art .t{font:600 3.2cqw/1.5 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--v2)}
+.pill{align-self:flex-start;background:var(--v);color:#fff;font:600 4cqw Montserrat,sans-serif;padding:2cqw 5cqw;border-radius:999px}
+.st{position:absolute!important;z-index:0!important;fill:var(--v)}
+.sq{aspect-ratio:1}.po{aspect-ratio:4/5}.sv{aspect-ratio:9/16}.cv{aspect-ratio:16/9}
+.on-v{background:var(--v);color:#fff}.on-v .t{color:#fff}.on-v .pill{background:var(--iv);color:var(--k)}.on-v .st{fill:var(--iv)}
+.on-i{background:var(--iv);color:var(--k)}.on-i .t{color:#5b34d6}
+.ring::after{content:"";position:absolute;right:-18cqw;bottom:-18cqw;width:62cqw;height:62cqw;border:2px solid var(--v);border-radius:50%;box-shadow:0 0 0 6cqw var(--k),0 0 0 6.4cqw rgba(122,77,245,.45)}
+.logos{aspect-ratio:1;background:var(--iv);color:var(--k);display:grid;grid-template-columns:1fr 1fr;align-content:center;justify-items:center;gap:2cqw;padding:5cqw}
+.logos svg{width:100%;max-width:40cqw}.logos svg:last-child{grid-column:1/-1}
+.cv h3{font-size:8cqw;max-width:15ch}.cv{justify-content:center;gap:2cqw}.cv .pill{margin-top:2cqw}
+.price{padding:36px 0 32px;border-top:1px solid var(--line);margin-top:12px}
+.price ul{list-style:none;padding:0;margin:16px 0 26px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.price li{border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px;color:var(--mute)}
+.price b{display:block;font:700 22px "Playfair Display",serif;color:var(--ink)}
+footer{padding:0 0 56px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="s" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></symbol></svg>
+<div class="wrap">
+
+<header class="hero">
+<p class="tag">Design that connects. Strategy that transforms.</p>
+<h1 class="mark">Diih<em>vibe</em>sign</h1>
+<p class="lead">Ad creatives, social media art and logos for brands that want real results. Fast delivery, two revisions included, files ready to upload.</p>
+<a class="btn" href="mailto:hello@yourdomain.com?subject=Free%20sample">Get a free sample</a>
+<div class="pts"><b>Strategic design</b><b>Real results</b></div>
+</header>
+
+<ul class="chips"><li>Ad creatives</li><li>Social posts</li><li>Carousels</li><li>Stories</li><li>Covers and banners</li><li>Flyers</li><li>Logos and brand kits</li></ul>
+
+<section class="sec" aria-labelledby="c">
+<h2 id="c">Carousel</h2>
+<p>Five slides, one idea each. Hook first, action last.</p>
+<div class="strip">
+<div class="art po ring"><span class="t">Swipe</span><div><h3>5 ad mistakes costing you sales</h3></div><span class="t">1 of 5</span></div>
+<div class="art po on-i"><span class="t">Mistake 1</span><div><h3>A weak first line</h3><p>If the hook needs a second read, the scroll wins.</p></div><span class="t">2 of 5</span></div>
+<div class="art po on-v"><span class="t">Mistake 2</span><div><h3>Too many ideas</h3><p>One message per creative. Test the rest.</p></div><span class="t">3 of 5</span></div>
+<div class="art po"><span class="t">Mistake 3</span><div><h3>No clear next step</h3><p>Say exactly what to do: book, shop or send a message.</p></div><span class="t">4 of 5</span></div>
+<div class="art po on-v"><svg class="st" style="right:8cqw;top:8cqw;width:16cqw;height:16cqw"><use href="#s"/></svg><span class="t">Your turn</span><div><h3>Want ads that convert?</h3></div><span class="pill">Send me a message</span></div>
+</div>
+<details><summary>Recipe for AI</summary><p>Five slides, 1080x1350. Slide 1 hook in Playfair Display 800, slides 2 to 4 one mistake each, slide 5 a call to action. Alternate black #07060a, ivory #f3efe8 and violet #7a4df5. Labels in Montserrat 600, tracked caps. Export each slide as PNG.</p></details>
+</section>
+
+<section class="sec" aria-labelledby="w">
+<h2 id="w">Selected work</h2>
+<p>Stories, ads, banners, flyers and logos in one consistent look.</p>
+<div class="work">
+
+<figure><div class="art sq"><svg class="st" style="right:7cqw;top:7cqw;width:14cqw;height:14cqw"><use href="#s"/></svg><span class="t">Winter edit</span><div><h3>Glow season sale</h3><p>Up to 30% off until Sunday</p></div><span class="pill">Shop the edit</span></div>
+<figcaption><b>Ad creative</b><span>Beauty shop, 1080x1080</span></figcaption>
+<details><summary>Recipe for AI</summary><p>Square feed ad. Black background, Playfair headline in ivory, one violet star, one pill button. Offer in 5 words, one action.</p></details></figure>
+
+<figure><div class="art sv ring"><svg class="st" style="left:8cqw;top:30cqw;width:30cqw;height:30cqw"><use href="#s"/></svg><span class="t">Free for 7 days</span><div><h3>Free brand audit</h3><p>Three quick wins for your feed. No strings.</p></div><span class="pill">Tap to book</span></div>
+<figcaption><b>Story</b><span>Services promo, 1080x1920</span></figcaption>
+<details><summary>Recipe for AI</summary><p>Vertical story. Keep text out of the top 250px and bottom 340px. Headline in the middle third, a large violet star as the focal shape, one tap-to-book pill.</p></details></figure>
+
+<figure><div class="art logos" role="img" aria-label="Three logo concepts: Aurea, Norte and Vela">
+<svg viewBox="0 0 120 120"><circle cx="60" cy="42" r="30" fill="#07060a"/><text x="60" y="53" text-anchor="middle" font-size="34" font-weight="800" font-family="Playfair Display,serif" fill="#f3efe8">A</text><svg x="76" y="10" width="14" height="14" fill="#7a4df5"><use href="#s"/></svg><text x="60" y="104" text-anchor="middle" font-size="20" font-weight="700" font-family="Playfair Display,serif" fill="#07060a">Aurea</text></svg>
+<svg viewBox="0 0 120 120"><text x="50" y="62" text-anchor="middle" font-size="40" font-weight="800" font-family="Playfair Display,serif" fill="#07060a">Norte</text><circle cx="98" cy="56" r="5" fill="#7a4df5"/><rect x="20" y="78" width="80" height="2" fill="#07060a"/></svg>
+<svg viewBox="0 0 120 120"><path d="M60 14L90 66H30Z" fill="#7a4df5"/><path d="M60 34L76 62H44Z" fill="#f3efe8"/><text x="60" y="98" text-anchor="middle" font-size="22" font-weight="700" font-family="Playfair Display,serif" fill="#07060a">Vela</text></svg>
+</div><figcaption><b>Logo concepts</b><span>Monogram, wordmark, emblem</span></figcaption>
+<details><summary>Recipe for AI</summary><p>Three directions as SVG: monogram in a circle, wordmark with one violet dot, geometric emblem. Max 2 colours each. Test at 32px, deliver SVG and PNG.</p></details></figure>
+
+<figure><div class="art cv"><span class="t">Design that connects</span><h3>Strategy that transforms your feed</h3><span class="pill">Message us</span>
+<svg class="st" style="right:5cqw;top:50%;margin-top:-9cqw;width:18cqw;height:18cqw"><use href="#s"/></svg></div>
+<figcaption><b>Cover banner</b><span>Facebook cover, 1640x624</span></figcaption>
+<details><summary>Recipe for AI</summary><p>Wide banner. Keep key content centred because mobile crops the sides. Tagline in tracked caps, headline in two lines, one pill, one violet star.</p></details></figure>
+
+<figure><div class="art po on-v"><span class="t">Online, free seats</span><div><h3>Brand Clinic Live</h3><p>Thursday 4 December, 7 pm</p></div><span class="pill">Reserve a seat</span><svg class="st" style="right:8cqw;top:30cqw;width:34cqw;height:34cqw"><use href="#s"/></svg></div>
+<figcaption><b>Flyer</b><span>Event, A5 or 1080x1350</span></figcaption>
+<details><summary>Recipe for AI</summary><p>Full violet background, ivory text, large star shape. Separate date, place and action. For print use A5, 300 dpi, 3 mm bleed.</p></details></figure>
+
+<figure><div class="art sv on-i"><span class="t">Tip of the day</span><div><h3>One message, one action</h3><p>Cut every second idea from your ad.</p></div><svg class="st" style="right:8cqw;bottom:10cqw;width:24cqw;height:24cqw"><use href="#s"/></svg></div>
+<figcaption><b>Story</b><span>Educational tip, 1080x1920</span></figcaption>
+<details><summary>Recipe for AI</summary><p>Light story for contrast with the dark feed. Short label, serif headline, one line of support, a single violet star.</p></details></figure>
+
+</div>
+</section>
+
+<section class="price" aria-labelledby="p">
+<h2 id="p">Simple pricing</h2>
+<ul>
+<li><b>From €35 / £30</b>Single post or ad, 2 revisions, 48 h</li>
+<li><b>From €90 / £78</b>Carousel, up to 5 slides</li>
+<li><b>From €150 / £130</b>Logo and mini brand kit</li>
+<li><b>From €130 / £112</b>Monthly plan, 4 designs</li>
+</ul>
+<a class="btn" href="mailto:hello@yourdomain.com?subject=Free%20sample">Send me your brand, get a free sample</a>
+</section>
+<footer>Sample work shown for demonstration. Every project uses your brand, colours and copy.</footer>
+</div>
+</body>
+</html>

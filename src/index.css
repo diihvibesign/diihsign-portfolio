@@ -1,0 +1,326 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f5f2fb;
+  --surface: rgba(122, 77, 245, 0.055);
+  --surface-card: rgba(250, 248, 255, 0.78);
+  --ink: #130d24;
+  --mute: #58506e;
+  --line: rgba(45, 28, 92, 0.13);
+  --v: #7a4df5;
+  --v2: #9b79ff;
+  --k: #0a0614;
+  --iv: #f4f1fa;
+}
+
+.dark {
+  --bg: #0a0614;
+  --surface: rgba(122, 77, 245, 0.08);
+  --surface-card: rgba(20, 12, 40, 0.65);
+  --ink: #f4f1fa;
+  --mute: #a89fc2;
+  --line: rgba(182, 160, 255, 0.16);
+  --v: #7a4df5;
+  --v2: #a487ff;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+  transition: background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.font-brand {
+  font-family: "Style Script", cursive;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.font-display {
+  font-family: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minimalist container & scalable cqw art system */
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 3D Purple Light Beam Hero Canvas */
+.ribbon-gl-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+.strip {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 6px 2px 16px;
+}
+
+.strip-item {
+  flex: 0 0 min(74vw, 290px);
+  scroll-snap-align: start;
+}
+
+.work {
+  columns: 3 260px;
+  column-gap: 16px;
+}
+
+.work figure {
+  margin: 0 0 22px;
+  break-inside: avoid;
+}
+
+/* Proportional Scalable Art Card (container-type: inline-size + cqw) */
+.art {
+  container-type: inline-size;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8cqw;
+  color: var(--iv);
+  background: var(--k);
+  box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.45);
+}
+
+.art > .art-layer {
+  position: relative;
+  z-index: 2;
+}
+
+.art h3 {
+  font-family: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+  font-size: 11cqw;
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.art p {
+  margin: 3cqw 0 0;
+  font-size: 4.5cqw;
+  line-height: 1.42;
+}
+
+.art .t {
+  font-weight: 600;
+  font-size: 3.2cqw;
+  line-height: 1.5;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--v2);
+}
+
+.art .cta-chip {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--v);
+  color: #fff;
+  font-weight: 600;
+  font-size: 4cqw;
+  padding: 2.2cqw 5.2cqw;
+  border-radius: 999px;
+}
+
+.art .st {
+  position: absolute;
+  z-index: 1;
+  fill: var(--v);
+  pointer-events: none;
+}
+
+.sq {
+  aspect-ratio: 1 / 1;
+}
+
+.po {
+  aspect-ratio: 4 / 5;
+}
+
+.sv {
+  aspect-ratio: 9 / 16;
+}
+
+.cv {
+  aspect-ratio: 16 / 9;
+  justify-content: center;
+  gap: 2.5cqw;
+}
+
+.cv h3 {
+  font-size: 7.8cqw;
+  max-width: 15ch;
+}
+
+.cv .cta-chip {
+  margin-top: 2cqw;
+}
+
+.on-v {
+  background: var(--v);
+  color: #fff;
+}
+
+.on-v .t {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.on-v .cta-chip {
+  background: var(--iv);
+  color: var(--k);
+}
+
+.on-v .st {
+  fill: var(--iv);
+}
+
+.on-i {
+  background: var(--iv);
+  color: var(--k);
+  border: 1px solid rgba(18, 13, 31, 0.08);
+}
+
+.on-i .t {
+  color: #5b34d6;
+}
+
+.ring::after {
+  content: "";
+  position: absolute;
+  right: -18cqw;
+  bottom: -18cqw;
+  width: 62cqw;
+  height: 62cqw;
+  border: 2px solid var(--v);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6cqw rgba(7, 6, 10, 0.72), 0 0 0 6.5cqw rgba(122, 77, 245, 0.45);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Smooth compositor-only animations */
+@keyframes shimmerFlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+@keyframes starFloat {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.08) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+.animate-star-float {
+  animation: starFloat 6s ease-in-out infinite;
+}
+
+.diih-shimmer {
+  background: linear-gradient(110deg, #7a4df5 0%, #9b79ff 48%, #7a4df5 92%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerFlow 4.8s ease infinite;
+}
+
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: translateX(-140%) skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::after {
+  animation: sheenSweep 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(122, 77, 245, 0.32);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 77, 245, 0.58);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-star-float,
+  .diih-shimmer {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Diihvibesign — Vibe Design Portfolio",
+  "description": "Strategic ad creatives, high-retention carousels, social media art and brand identities crafted for European brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
